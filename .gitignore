@@ -1,0 +1,17 @@
+# Build output
+obj/
+*.o
+*.d
+*.img
+*.a
+*.tar.gz
+
+# Bochs runtime output
+bochs.log
+bochs.out
+bochs.out.*
+
+# Bochs BIOS ROM images (not part of this source tree; ship with Bochs)
+BIOS-bochs-latest
+BIOS-bochs-latest_2-3
+VGABIOS-lgpl-latest
